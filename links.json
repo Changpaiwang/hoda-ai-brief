@@ -1,0 +1,24 @@
+[
+ {"date":"2026-12-19","title":"週六AI影音創作｜哼一段變整首歌？Google Lyria 4＋PixVerse V7 一次60秒","video":"https://youtube.com/shorts/HrmIOBaqePg","links":[
+  ["Google Flow Music（Lyria 4）官網","https://www.flowmusic.app/"],
+  ["Flow Music｜iPhone App Store","https://apps.apple.com/tw/app/google-flow-music-ai-studio/id6760315723"],
+  ["Flow Music｜Android Google Play","https://play.google.com/store/apps/details?id=com.google.android.apps.labs.reuben"],
+  ["PixVerse（V7）官網（iPhone 請由官網下載按鈕進入）","https://pixverse.ai/"],
+  ["PixVerse｜Android Google Play","https://play.google.com/store/apps/details?id=com.pixverseai.pixverse"],
+  ["新聞來源：Google｜Introducing Lyria 4 in Google Flow Music","https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/"],
+  ["新聞來源：Google DeepMind｜Lyria 4","https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/"],
+  ["新聞來源：PixVerse Unveils V7","https://pixverse.ai/en/blog/pixverse-unveils-v7"]]},
+ {"date":"2026-12-18","title":"禾大AI週報｜GitHub 本週熱門 Top 10","video":"https://youtube.com/shorts/O_e9Yat1vYw","links":[
+  ["1. Decepticon｜AI 資安紅隊代理（只測自己有授權的系統）","https://github.com/BitterSecurity/Decepticon"],
+  ["3. context-mode｜幫 AI 代理省上下文","https://github.com/mksglu/context-mode"],
+  ["4. openai/plugins｜Codex 外掛範例","https://github.com/openai/plugins"],
+  ["5. LangBot｜AI 助理接進 LINE、Slack","https://github.com/langbot-app/LangBot"],
+  ["6. Argus｜Windows 工作管理員","https://github.com/Ray-lea/Argus"],
+  ["7. GPUI｜顯示卡加速介面框架","https://github.com/zed-industries/gpui"],
+  ["8. claude-code-best-practice","https://github.com/shanraisshan/claude-code-best-practice"],
+  ["9. Path of Building（PoE2）","https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2"],
+  ["10. Magnitude｜本機大模型推論引擎","https://github.com/magnitudedev/magnitude"]]},
+ {"date":"2026-12-17","title":"4萬3千個AI同時上班？Anthropic內部數據＋Google便宜判斷模型","video":"https://youtube.com/shorts/QKL_2YM3XHs","links":[
+  ["新聞來源：Anthropic｜Scaling agents","https://www.anthropic.com/institute/scaling-agents"],
+  ["新聞來源：Google｜Gemini Decision 2","https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"]]}
+]
