@@ -164,5 +164,62 @@
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
    ]
   ]
+ },
+ {
+  "date": "2026-12-21",
+  "title": "ChatGPT 語音換了，付錢也改不回來？",
+  "video": "https://www.youtube.com/@hoda_ai_brief",
+  "links": [
+   [
+    "ChatGPT 下載（官方）",
+    "https://chatgpt.com/download"
+   ],
+   [
+    "語音停用公告（OpenAI 說明中心，繁中）",
+    "https://help.openai.com/zh-hant/articles/20001638-retiring-advanced-and-standard-voice-in-chatgpt"
+   ],
+   [
+    "ChatGPT Voice 說明（方案、新聲音、常見問題）",
+    "https://help.openai.com/en/articles/20001274-chatgpt-voice"
+   ],
+   [
+    "舊版朗讀 Legacy 設定（Release notes 12/15）",
+    "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+   ],
+   [
+    "媒體報導：自由時報 12/19",
+    "https://ai.ltn.com.tw/article/breakingnews/5677478"
+   ]
+  ],
+  "article": [
+   {
+    "t": 0,
+    "p": "ChatGPT 的語音功能在 2026 年 12 月 11 日換了一套。OpenAI 說明中心公告，舊的「進階語音」和「標準語音」已經停用，現在一律預設使用新的 GPT-Live，就算是付費會員，也不能在設定裡選回舊的語音對話。"
+   },
+   {
+    "t": 13,
+    "p": "新舊最大的差別在對話方式。以前像對講機，要等你整句講完它才回答；GPT-Live 像打電話，可以一邊聽一邊說，會插入「嗯嗯」、「對啊」這種回應，你也可以隨時打斷它。好處是自然，缺點是有些人會覺得它太快插話。"
+   },
+   {
+    "t": 23,
+    "p": "用量依方案不同：免費版只能有限度使用；Go 方案一天 3 小時；Plus 和 Pro 用完整版的 Live 1.2，但語音會算進 5 小時和每週的用量上限。12 月 18 日 OpenAI 又更新一次，多了 15 種新聲音，其中包含華語，Plus 和 Pro 在手機上還能分享鏡頭和螢幕。"
+   },
+   {
+    "t": 39,
+    "p": "想聽回舊聲音，目前唯一的路是網頁版的「朗讀」功能：打開網頁版 ChatGPT，到設定、語音、朗讀、模型，選 Legacy。手機 App 沒有這個設定，而且 OpenAI 說 2027 年 1 月 5 日就會把 Legacy 收掉，從 12 月 21 日算起只剩 15 天。"
+   },
+   {
+    "t": 52,
+    "p": "另外有媒體報導（自由時報 12/19，引述 OpenAI 系統卡）：新模型在 8 項成人語音安全測試中有 7 項比上一代好，但在未成年測試的「血腥內容」這一項，合格率從 98.4% 降到 94.6%。系統卡原文我們沒有直接查到，先當成媒體報導看待。"
+   },
+   {
+    "t": 58,
+    "p": "我們的看法：AI 產品說改就改，聲音、功能、方案都可能一夜之間不一樣。公司如果有用 AI 做的重要聲音素材，例如廣告配音、客服語音，要自己留一份檔案，或改用本機語音、有商用授權的配音，才不會被平台的改版牽著走。"
+   },
+   {
+    "t": 62,
+    "p": "今天就能做的兩件事：第一，到語音設定換一個新聲音試試看，找一個自己聽得舒服的。第二，嫌它太快插話，就在通話一開始先說「等我叫你再回答」，這是 OpenAI 說明頁寫的做法；但官方也提醒，長停頓或背景聲音還是可能讓它插話。"
+   }
+  ]
  }
 ]
