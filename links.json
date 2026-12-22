@@ -1,225 +1,264 @@
 [
- {
-  "date": "2026-12-20",
-  "title": "禾大AI週報｜GitHub 本週熱門 Top 10（2026/12/20）",
-  "video": "https://www.youtube.com/shorts/rUwmltoTddI",
-  "links": [
-   [
-    "第1名 Decepticon（AI 資安紅隊代理，只能測有授權的系統）",
-    "https://github.com/BitterSecurity/Decepticon/releases"
-   ],
-   [
-    "第3名 openai/plugins（OpenAI 官方 Codex 外掛範例）",
-    "https://github.com/openai/plugins"
-   ],
-   [
-    "第4名 context-mode（幫 AI 助手省上下文）",
-    "https://github.com/mksglu/context-mode/releases"
-   ],
-   [
-    "第5名 claude-code-best-practice（Claude Code 最佳實踐大全）",
-    "https://github.com/shanraisshan/claude-code-best-practice"
-   ],
-   [
-    "第6名 Argus（Rust 寫的 Windows 工作管理員）",
-    "https://github.com/Ray-lea/Argus/releases"
-   ],
-   [
-    "第7名 LangBot（把 AI 客服接進 LINE、Slack）",
-    "https://github.com/langbot-app/LangBot/releases"
-   ],
-   [
-    "第8名 Magnitude（讓一般電腦跑大模型）",
-    "https://github.com/magnitudedev/magnitude/releases"
-   ],
-   [
-    "第9名 Hermes Agent（會自己累積技能的 AI 助理）",
-    "https://hermesagent.com/docs/getting-started/installation"
-   ],
-   [
-    "第10名 Kronos（讀 K 線的金融模型，僅供內部研究參考，不構成投資建議）",
-    "https://github.com/shiyu-coder/Kronos"
-   ]
-  ],
-  "article": [
-   {
-    "t": 0,
-    "p": "這週 GitHub 熱門前十名，有八個上一集就在榜上，新面孔只有兩個：會自己累積技能的 AI 助理 Hermes Agent，和專門讀 K 線的金融模型 Kronos。AI 代理和周邊工具繼續霸榜，也開始走進金融這種專業領域。"
-   },
-   {
-    "t": 16,
-    "p": "發生了什麼：我們在 12 月 20 日上午 10 點抓了 GitHub 每週熱門榜。第一名還是 Decepticon，會自己規劃滲透測試的資安 AI。新增星數最多的是第六名 Argus，一週 11,610 顆，是 Windows 工作管理員。第二名是成人內容軟體，本頻道不介紹、不附連結。其他還有 OpenAI 的 Codex 外掛範例、幫 AI 助手省上下文的 context-mode、Claude Code 最佳實踐大全、把 AI 客服接進 LINE 的 LangBot，以及讓一般電腦跑大模型的 Magnitude。"
-   },
-   {
-    "t": 113,
-    "p": "我們的看法：值得看的有三個。Hermes Agent 在 12 月 18 日出了新版，能從做過的事自動建立技能，也能從 Telegram、Slack 跟它講話，還內建排程，我們公司的 AI 秘書就是用它架的。Claude Code 最佳實踐只是整理文件，沒有安裝風險，適合拿來對照自己的工作流程。Kronos 用超過 45 個交易所的資料訓練，可當內部研究參考。資安工具和本機推論引擎比較適合有工程師的團隊，一般上班族先不用理會。"
-   },
-   {
-    "t": 117,
-    "p": "怎麼開始用：第一步，打開 Claude Code 最佳實踐，挑一兩條跟你現在做法不同的地方對照。第二步，想試 Hermes Agent，先讀官方安裝說明，再找一台不放重要資料的測試電腦安裝。第三步，Kronos 需要會寫程式的人協助試跑。這週我們自己什麼都沒安裝，試用都先在測試機做。"
-   },
-   {
-    "t": 140,
-    "p": "要注意：這三個都是 MIT 授權，軟體免費、可以商用；但 Hermes Agent 要另外接 AI 模型，費用看你選哪一家。context-mode 可以自用，不能包裝成託管服務來賣。OpenAI 的外掛範例沒有標示授權，商用前要先確認。Decepticon 作者明講，沒有系統主人書面授權不能使用。Kronos 作者也提醒，範例不是能直接上線的交易系統，請不要拿來當投資依據。"
-   },
-   {
-    "t": 146,
-    "p": "今天就能做的小動作：花五分鐘打開 Claude Code 最佳實踐，找一條明天就能照做的建議，寫進自己的工作清單。"
-   }
-  ]
- },
- {
-  "date": "2026-12-19",
-  "title": "週六AI影音創作｜哼一段變整首歌？Google Lyria 4＋PixVerse V7 一次60秒",
-  "video": "https://youtube.com/shorts/HrmIOBaqePg",
-  "links": [
-   [
-    "Google Flow Music（Lyria 4）官網",
-    "https://www.flowmusic.app/"
-   ],
-   [
-    "Flow Music｜iPhone App Store",
-    "https://apps.apple.com/tw/app/google-flow-music-ai-studio/id6760315723"
-   ],
-   [
-    "Flow Music｜Android Google Play",
-    "https://play.google.com/store/apps/details?id=com.google.android.apps.labs.reuben"
-   ],
-   [
-    "PixVerse（V7）官網（iPhone 請由官網下載按鈕進入）",
-    "https://pixverse.ai/"
-   ],
-   [
-    "PixVerse｜Android Google Play",
-    "https://play.google.com/store/apps/details?id=com.pixverseai.pixverse"
-   ],
-   [
-    "新聞來源：Google｜Introducing Lyria 4 in Google Flow Music",
-    "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/"
-   ],
-   [
-    "新聞來源：Google DeepMind｜Lyria 4",
-    "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/"
-   ],
-   [
-    "新聞來源：PixVerse Unveils V7",
-    "https://pixverse.ai/en/blog/pixverse-unveils-v7"
-   ]
-  ]
- },
- {
-  "date": "2026-12-18",
-  "title": "禾大AI週報｜GitHub 本週熱門 Top 10",
-  "video": "https://youtube.com/shorts/O_e9Yat1vYw",
-  "links": [
-   [
-    "1. Decepticon｜AI 資安紅隊代理（只測自己有授權的系統）",
-    "https://github.com/BitterSecurity/Decepticon"
-   ],
-   [
-    "3. context-mode｜幫 AI 代理省上下文",
-    "https://github.com/mksglu/context-mode"
-   ],
-   [
-    "4. openai/plugins｜Codex 外掛範例",
-    "https://github.com/openai/plugins"
-   ],
-   [
-    "5. LangBot｜AI 助理接進 LINE、Slack",
-    "https://github.com/langbot-app/LangBot"
-   ],
-   [
-    "6. Argus｜Windows 工作管理員",
-    "https://github.com/Ray-lea/Argus"
-   ],
-   [
-    "7. GPUI｜顯示卡加速介面框架",
-    "https://github.com/zed-industries/gpui"
-   ],
-   [
-    "8. claude-code-best-practice",
-    "https://github.com/shanraisshan/claude-code-best-practice"
-   ],
-   [
-    "9. Path of Building（PoE2）",
-    "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2"
-   ],
-   [
-    "10. Magnitude｜本機大模型推論引擎",
-    "https://github.com/magnitudedev/magnitude"
-   ]
-  ]
- },
- {
-  "date": "2026-12-17",
-  "title": "4萬3千個AI同時上班？Anthropic內部數據＋Google便宜判斷模型",
-  "video": "https://youtube.com/shorts/QKL_2YM3XHs",
-  "links": [
-   [
-    "新聞來源：Anthropic｜Scaling agents",
-    "https://www.anthropic.com/institute/scaling-agents"
-   ],
-   [
-    "新聞來源：Google｜Gemini Decision 2",
-    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
-   ]
-  ]
- },
- {
-  "date": "2026-12-21",
-  "title": "ChatGPT 語音換了，付錢也改不回來？",
-  "video": "https://www.youtube.com/shorts/aPbWAAhOcTg",
-  "links": [
-   [
-    "ChatGPT 下載（官方）",
-    "https://chatgpt.com/download"
-   ],
-   [
-    "語音停用公告（OpenAI 說明中心，繁中）",
-    "https://help.openai.com/zh-hant/articles/20001638-retiring-advanced-and-standard-voice-in-chatgpt"
-   ],
-   [
-    "ChatGPT Voice 說明（方案、新聲音、常見問題）",
-    "https://help.openai.com/en/articles/20001274-chatgpt-voice"
-   ],
-   [
-    "舊版朗讀 Legacy 設定（Release notes 12/15）",
-    "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
-   ],
-   [
-    "媒體報導：自由時報 12/19",
-    "https://ai.ltn.com.tw/article/breakingnews/5677478"
-   ]
-  ],
-  "article": [
-   {
-    "t": 0,
-    "p": "ChatGPT 的語音功能在 2026 年 12 月 11 日換了一套。OpenAI 說明中心公告，舊的「進階語音」和「標準語音」已經停用，現在一律預設使用新的 GPT-Live，就算是付費會員，也不能在設定裡選回舊的語音對話。"
-   },
-   {
-    "t": 13,
-    "p": "新舊最大的差別在對話方式。以前像對講機，要等你整句講完它才回答；GPT-Live 像打電話，可以一邊聽一邊說，會插入「嗯嗯」、「對啊」這種回應，你也可以隨時打斷它。好處是自然，缺點是有些人會覺得它太快插話。"
-   },
-   {
-    "t": 23,
-    "p": "用量依方案不同：免費版只能有限度使用；Go 方案一天 3 小時；Plus 和 Pro 用完整版的 Live 1.2；Plus 會算進 5 小時和每週的用量上限，Pro 只算進每週共用額度，沒有 5 小時限制。12 月 18 日 OpenAI 又更新一次，多了 15 種新聲音，其中包含華語，Plus 和 Pro 在手機上還能分享鏡頭和螢幕。"
-   },
-   {
-    "t": 39,
-    "p": "想聽回舊聲音，目前唯一的路是網頁版的「朗讀」功能：打開網頁版 ChatGPT，到設定、語音、朗讀、模型，選 Legacy。手機 App 沒有這個設定，而且 OpenAI 說 2027 年 1 月 5 日就會把 Legacy 收掉，從 12 月 21 日算起只剩 15 天。"
-   },
-   {
-    "t": 52,
-    "p": "另外有媒體報導（自由時報 12/19，引述 OpenAI 系統卡）：新模型在 8 項成人語音安全測試中有 7 項比上一代好，但在未成年測試的「血腥內容」這一項，合格率從 98.4% 降到 94.6%。系統卡原文我們沒有直接查到，先當成媒體報導看待。"
-   },
-   {
-    "t": 58,
-    "p": "我們的看法：AI 產品說改就改，聲音、功能、方案都可能一夜之間不一樣。公司如果有用 AI 做的重要聲音素材，例如廣告配音、客服語音，要自己留一份檔案，或改用本機語音、有商用授權的配音，才不會被平台的改版牽著走。"
-   },
-   {
-    "t": 62,
-    "p": "今天就能做的兩件事：第一，到語音設定換一個新聲音試試看，找一個自己聽得舒服的。第二，嫌它太快插話，就在通話一開始先說「等我叫你再回答」，這是 OpenAI 說明頁寫的做法；但官方也提醒，長停頓或背景聲音還是可能讓它插話。"
-   }
-  ]
- }
+  {
+    "date": "2026-12-22",
+    "title": "禾大AI早報｜週二工具實測｜整部勞基法丟進去，問特休幾天？免費 Gemini Notebook",
+    "video": "https://www.youtube.com/@hoda_ai_brief",
+    "links": [
+      [
+        "Gemini Notebook 官網",
+        "https://notebook.google/"
+      ],
+      [
+        "開始使用（網頁版）",
+        "https://notebook.google.com/"
+      ],
+      [
+        "手機 App 下載頁",
+        "https://notebook.google/intl/zh-TW/app"
+      ],
+      [
+        "Google Play",
+        "https://play.google.com/store/apps/details?id=com.google.android.apps.labs.language.tailwind"
+      ],
+      [
+        "App Store",
+        "https://apps.apple.com/app/id6737527615"
+      ],
+      [
+        "免費版用量限制（官方說明）",
+        "https://support.google.com/gemininotebook/answer/16213268?hl=zh-Hant"
+      ],
+      [
+        "漫畫功能說明（官方，含用量限制）",
+        "https://support.google.com/gemininotebook/answer/19048732?hl=zh-Hant"
+      ],
+      [
+        "示範用的勞動基準法（全國法規資料庫）",
+        "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0030001"
+      ]
+    ]
+  },
+  {
+    "date": "2026-12-20",
+    "title": "禾大AI週報｜GitHub 本週熱門 Top 10（2026/12/20）",
+    "video": "https://www.youtube.com/shorts/rUwmltoTddI",
+    "links": [
+      [
+        "第1名 Decepticon（AI 資安紅隊代理，只能測有授權的系統）",
+        "https://github.com/BitterSecurity/Decepticon/releases"
+      ],
+      [
+        "第3名 openai/plugins（OpenAI 官方 Codex 外掛範例）",
+        "https://github.com/openai/plugins"
+      ],
+      [
+        "第4名 context-mode（幫 AI 助手省上下文）",
+        "https://github.com/mksglu/context-mode/releases"
+      ],
+      [
+        "第5名 claude-code-best-practice（Claude Code 最佳實踐大全）",
+        "https://github.com/shanraisshan/claude-code-best-practice"
+      ],
+      [
+        "第6名 Argus（Rust 寫的 Windows 工作管理員）",
+        "https://github.com/Ray-lea/Argus/releases"
+      ],
+      [
+        "第7名 LangBot（把 AI 客服接進 LINE、Slack）",
+        "https://github.com/langbot-app/LangBot/releases"
+      ],
+      [
+        "第8名 Magnitude（讓一般電腦跑大模型）",
+        "https://github.com/magnitudedev/magnitude/releases"
+      ],
+      [
+        "第9名 Hermes Agent（會自己累積技能的 AI 助理）",
+        "https://hermesagent.com/docs/getting-started/installation"
+      ],
+      [
+        "第10名 Kronos（讀 K 線的金融模型，僅供內部研究參考，不構成投資建議）",
+        "https://github.com/shiyu-coder/Kronos"
+      ]
+    ],
+    "article": [
+      {
+        "t": 0,
+        "p": "這週 GitHub 熱門前十名，有八個上一集就在榜上，新面孔只有兩個：會自己累積技能的 AI 助理 Hermes Agent，和專門讀 K 線的金融模型 Kronos。AI 代理和周邊工具繼續霸榜，也開始走進金融這種專業領域。"
+      },
+      {
+        "t": 16,
+        "p": "發生了什麼：我們在 12 月 20 日上午 10 點抓了 GitHub 每週熱門榜。第一名還是 Decepticon，會自己規劃滲透測試的資安 AI。新增星數最多的是第六名 Argus，一週 11,610 顆，是 Windows 工作管理員。第二名是成人內容軟體，本頻道不介紹、不附連結。其他還有 OpenAI 的 Codex 外掛範例、幫 AI 助手省上下文的 context-mode、Claude Code 最佳實踐大全、把 AI 客服接進 LINE 的 LangBot，以及讓一般電腦跑大模型的 Magnitude。"
+      },
+      {
+        "t": 113,
+        "p": "我們的看法：值得看的有三個。Hermes Agent 在 12 月 18 日出了新版，能從做過的事自動建立技能，也能從 Telegram、Slack 跟它講話，還內建排程，我們公司的 AI 秘書就是用它架的。Claude Code 最佳實踐只是整理文件，沒有安裝風險，適合拿來對照自己的工作流程。Kronos 用超過 45 個交易所的資料訓練，可當內部研究參考。資安工具和本機推論引擎比較適合有工程師的團隊，一般上班族先不用理會。"
+      },
+      {
+        "t": 117,
+        "p": "怎麼開始用：第一步，打開 Claude Code 最佳實踐，挑一兩條跟你現在做法不同的地方對照。第二步，想試 Hermes Agent，先讀官方安裝說明，再找一台不放重要資料的測試電腦安裝。第三步，Kronos 需要會寫程式的人協助試跑。這週我們自己什麼都沒安裝，試用都先在測試機做。"
+      },
+      {
+        "t": 140,
+        "p": "要注意：這三個都是 MIT 授權，軟體免費、可以商用；但 Hermes Agent 要另外接 AI 模型，費用看你選哪一家。context-mode 可以自用，不能包裝成託管服務來賣。OpenAI 的外掛範例沒有標示授權，商用前要先確認。Decepticon 作者明講，沒有系統主人書面授權不能使用。Kronos 作者也提醒，範例不是能直接上線的交易系統，請不要拿來當投資依據。"
+      },
+      {
+        "t": 146,
+        "p": "今天就能做的小動作：花五分鐘打開 Claude Code 最佳實踐，找一條明天就能照做的建議，寫進自己的工作清單。"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "title": "週六AI影音創作｜哼一段變整首歌？Google Lyria 4＋PixVerse V7 一次60秒",
+    "video": "https://youtube.com/shorts/HrmIOBaqePg",
+    "links": [
+      [
+        "Google Flow Music（Lyria 4）官網",
+        "https://www.flowmusic.app/"
+      ],
+      [
+        "Flow Music｜iPhone App Store",
+        "https://apps.apple.com/tw/app/google-flow-music-ai-studio/id6760315723"
+      ],
+      [
+        "Flow Music｜Android Google Play",
+        "https://play.google.com/store/apps/details?id=com.google.android.apps.labs.reuben"
+      ],
+      [
+        "PixVerse（V7）官網（iPhone 請由官網下載按鈕進入）",
+        "https://pixverse.ai/"
+      ],
+      [
+        "PixVerse｜Android Google Play",
+        "https://play.google.com/store/apps/details?id=com.pixverseai.pixverse"
+      ],
+      [
+        "新聞來源：Google｜Introducing Lyria 4 in Google Flow Music",
+        "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/"
+      ],
+      [
+        "新聞來源：Google DeepMind｜Lyria 4",
+        "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/"
+      ],
+      [
+        "新聞來源：PixVerse Unveils V7",
+        "https://pixverse.ai/en/blog/pixverse-unveils-v7"
+      ]
+    ]
+  },
+  {
+    "date": "2026-12-18",
+    "title": "禾大AI週報｜GitHub 本週熱門 Top 10",
+    "video": "https://youtube.com/shorts/O_e9Yat1vYw",
+    "links": [
+      [
+        "1. Decepticon｜AI 資安紅隊代理（只測自己有授權的系統）",
+        "https://github.com/BitterSecurity/Decepticon"
+      ],
+      [
+        "3. context-mode｜幫 AI 代理省上下文",
+        "https://github.com/mksglu/context-mode"
+      ],
+      [
+        "4. openai/plugins｜Codex 外掛範例",
+        "https://github.com/openai/plugins"
+      ],
+      [
+        "5. LangBot｜AI 助理接進 LINE、Slack",
+        "https://github.com/langbot-app/LangBot"
+      ],
+      [
+        "6. Argus｜Windows 工作管理員",
+        "https://github.com/Ray-lea/Argus"
+      ],
+      [
+        "7. GPUI｜顯示卡加速介面框架",
+        "https://github.com/zed-industries/gpui"
+      ],
+      [
+        "8. claude-code-best-practice",
+        "https://github.com/shanraisshan/claude-code-best-practice"
+      ],
+      [
+        "9. Path of Building（PoE2）",
+        "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2"
+      ],
+      [
+        "10. Magnitude｜本機大模型推論引擎",
+        "https://github.com/magnitudedev/magnitude"
+      ]
+    ]
+  },
+  {
+    "date": "2026-12-17",
+    "title": "4萬3千個AI同時上班？Anthropic內部數據＋Google便宜判斷模型",
+    "video": "https://youtube.com/shorts/QKL_2YM3XHs",
+    "links": [
+      [
+        "新聞來源：Anthropic｜Scaling agents",
+        "https://www.anthropic.com/institute/scaling-agents"
+      ],
+      [
+        "新聞來源：Google｜Gemini Decision 2",
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
+      ]
+    ]
+  },
+  {
+    "date": "2026-12-21",
+    "title": "ChatGPT 語音換了，付錢也改不回來？",
+    "video": "https://www.youtube.com/shorts/aPbWAAhOcTg",
+    "links": [
+      [
+        "ChatGPT 下載（官方）",
+        "https://chatgpt.com/download"
+      ],
+      [
+        "語音停用公告（OpenAI 說明中心，繁中）",
+        "https://help.openai.com/zh-hant/articles/20001638-retiring-advanced-and-standard-voice-in-chatgpt"
+      ],
+      [
+        "ChatGPT Voice 說明（方案、新聲音、常見問題）",
+        "https://help.openai.com/en/articles/20001274-chatgpt-voice"
+      ],
+      [
+        "舊版朗讀 Legacy 設定（Release notes 12/15）",
+        "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+      ],
+      [
+        "媒體報導：自由時報 12/19",
+        "https://ai.ltn.com.tw/article/breakingnews/5677478"
+      ]
+    ],
+    "article": [
+      {
+        "t": 0,
+        "p": "ChatGPT 的語音功能在 2026 年 12 月 11 日換了一套。OpenAI 說明中心公告，舊的「進階語音」和「標準語音」已經停用，現在一律預設使用新的 GPT-Live，就算是付費會員，也不能在設定裡選回舊的語音對話。"
+      },
+      {
+        "t": 13,
+        "p": "新舊最大的差別在對話方式。以前像對講機，要等你整句講完它才回答；GPT-Live 像打電話，可以一邊聽一邊說，會插入「嗯嗯」、「對啊」這種回應，你也可以隨時打斷它。好處是自然，缺點是有些人會覺得它太快插話。"
+      },
+      {
+        "t": 23,
+        "p": "用量依方案不同：免費版只能有限度使用；Go 方案一天 3 小時；Plus 和 Pro 用完整版的 Live 1.2；Plus 會算進 5 小時和每週的用量上限，Pro 只算進每週共用額度，沒有 5 小時限制。12 月 18 日 OpenAI 又更新一次，多了 15 種新聲音，其中包含華語，Plus 和 Pro 在手機上還能分享鏡頭和螢幕。"
+      },
+      {
+        "t": 39,
+        "p": "想聽回舊聲音，目前唯一的路是網頁版的「朗讀」功能：打開網頁版 ChatGPT，到設定、語音、朗讀、模型，選 Legacy。手機 App 沒有這個設定，而且 OpenAI 說 2027 年 1 月 5 日就會把 Legacy 收掉，從 12 月 21 日算起只剩 15 天。"
+      },
+      {
+        "t": 52,
+        "p": "另外有媒體報導（自由時報 12/19，引述 OpenAI 系統卡）：新模型在 8 項成人語音安全測試中有 7 項比上一代好，但在未成年測試的「血腥內容」這一項，合格率從 98.4% 降到 94.6%。系統卡原文我們沒有直接查到，先當成媒體報導看待。"
+      },
+      {
+        "t": 58,
+        "p": "我們的看法：AI 產品說改就改，聲音、功能、方案都可能一夜之間不一樣。公司如果有用 AI 做的重要聲音素材，例如廣告配音、客服語音，要自己留一份檔案，或改用本機語音、有商用授權的配音，才不會被平台的改版牽著走。"
+      },
+      {
+        "t": 62,
+        "p": "今天就能做的兩件事：第一，到語音設定換一個新聲音試試看，找一個自己聽得舒服的。第二，嫌它太快插話，就在通話一開始先說「等我叫你再回答」，這是 OpenAI 說明頁寫的做法；但官方也提醒，長停頓或背景聲音還是可能讓它插話。"
+      }
+    ]
+  }
 ]
