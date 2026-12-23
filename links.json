@@ -1,5 +1,58 @@
 [
  {
+  "date": "2026-12-23",
+  "title": "禾大AI早報｜週三AI賺錢案例｜包工程老闆用 ChatGPT，估計客人詢問多兩成五",
+  "video": "https://www.youtube.com/shorts/LS0QUU_LReQ",
+  "links": [
+   [
+    "ChatGPT 下載（官方）",
+    "https://chatgpt.com/download/"
+   ],
+   [
+    "ChatGPT（Google Play）",
+    "https://play.google.com/store/apps/details?id=com.openai.chatgpt"
+   ],
+   [
+    "ChatGPT（App Store）",
+    "https://apps.apple.com/app/chatgpt/id6448311069"
+   ],
+   [
+    "案例原文：OpenAI Academy（2026/5/8）",
+    "https://academy.openai.com/public/blogs/how-chatgpt-became-a-contractors-back-office-2026-05-07"
+   ],
+   [
+    "美國銀行 2026 年 12 月報告（Business Checkpoint）",
+    "https://institute.bankofamerica.com/economic-insights/business-checkpoint-december-2026.html"
+   ]
+  ],
+  "article": [
+   {
+    "t": 0,
+    "p": "OpenAI 官方學院（OpenAI Academy）2026 年 5 月 8 日的文章介紹了一位南加州營造商：他把 ChatGPT 當成辦公室助理，用了三招。他自己估計，客人詢問多了約 25%。"
+   },
+   {
+    "t": 16,
+    "p": "第一招，讓客人找得到你。他請 ChatGPT 改寫網站，對準「地名＋工程」這類搜尋。他自己估計詢問多了約 25%，一年營收多出六位數美元（10 萬美元以上）。這是老闆本人的估計，不是第三方統計。"
+   },
+   {
+    "t": 31,
+    "p": "第二招，請款單自動歸檔。他手上約 30 個工地，每天好幾張請款單。他用 ChatGPT 寫了一個小程式接上信箱，自動讀請款單、認出是哪個工地、放進對應資料夾。第一版約 2 小時做好，現在每週省 5～6 小時。"
+   },
+   {
+    "t": 49,
+    "p": "第三招，看天氣排工：未來 7 天降雨機率超過 40% 的日子，自動寫進行事曆，提早調整工班。"
+   },
+   {
+    "t": 55,
+    "p": "美國銀行 2026 年 12 月的報告：企業客戶平均每家的 AI 支出，到 11 月比年初多了 26% 以上。花錢用 AI 的公司越來越多。"
+   },
+   {
+    "t": 63,
+    "p": "早報看法：多賺的錢，先靠客人找得到你，省時間是第二步。第一招今天就能做；接信箱的程式，先想清楚它能讀哪些資料。今天的小動作：把你的服務介紹貼給 ChatGPT，請它用「地區＋服務」改寫，例如「台中水電維修」。"
+   }
+  ]
+ },
+ {
   "date": "2026-12-22",
   "title": "禾大AI早報｜週二工具實測｜整部勞基法丟進去，問特休幾天？免費 Gemini Notebook",
   "video": "https://www.youtube.com/shorts/3lVHo4dPOZM",
