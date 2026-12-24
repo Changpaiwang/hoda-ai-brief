@@ -1,5 +1,85 @@
 [
  {
+  "date": "2026-12-24",
+  "title": "禾大AI早報｜你的電腦能跑哪種AI？8G到16G獨顯一張表看懂",
+  "video": "https://www.youtube.com/shorts/whMosnv1obA",
+  "links": [
+   [
+    "LM Studio 下載（官方）",
+    "https://lmstudio.ai/download"
+   ],
+   [
+    "LM Studio 官方系統需求",
+    "https://lmstudio.ai/docs/app/system-requirements"
+   ],
+   [
+    "Ollama 下載（官方）",
+    "https://ollama.com/download"
+   ],
+   [
+    "Ollama 關閉思考模式（官方說明）",
+    "https://ollama.com/blog/thinking"
+   ],
+   [
+    "Ollama 對話長度與記憶體（官方說明）",
+    "https://docs.ollama.com/context-length"
+   ],
+   [
+    "Google AI Edge Gallery（Google Play）",
+    "https://play.google.com/store/apps/details?id=com.google.ai.edge.gallery"
+   ],
+   [
+    "Google AI Edge Gallery（App Store）",
+    "https://apps.apple.com/tw/app/google-ai-edge-gallery/id6749645337"
+   ],
+   [
+    "PocketPal AI（開源專案頁）",
+    "https://github.com/a-ghorbani/pocketpal-ai"
+   ],
+   [
+    "LocalScore 跑分：RTX 5060 Ti 16GB",
+    "https://www.localscore.ai/accelerator/860"
+   ],
+   [
+    "LocalScore 跑分：Apple M4 16GB",
+    "https://www.localscore.ai/accelerator/32"
+   ],
+   [
+    "LocalScore 跑分：Apple M4 Pro（48GB 機型）",
+    "https://www.localscore.ai/accelerator/777"
+   ],
+   [
+    "Ollama Qwen3 模型大小表",
+    "https://ollama.com/library/qwen3/tags"
+   ]
+  ],
+  "article": [
+   {
+    "t": 0,
+    "p": "電腦能跑多大的本機 AI，看記憶體就夠，不是看電腦價格。常見的 4-bit 壓縮模型，每 1B（10 億參數）約佔 0.6～0.7 GB，另外還要留系統空間。"
+   },
+   {
+    "t": 11,
+    "p": "【整理表｜資料日期 2026/12/24】①手機（8～12 GB）：順跑 1B～4B，旗艦機估計每秒約 15～25 token（估計值，未實機測），久用會發熱降速。②8 GB 筆電：順跑 3B～4B；LM Studio 官方建議 8GB Mac 只挑小模型、短對話。③16 GB 電腦：順跑 7B～9B，是入門門檻；M4 Mac 16GB 公開跑分 8B 約 16.9 token/秒、14B 約 9.0。④24～32 GB 電腦：24 GB 跑 14B（約 9.3 GB），32 GB 才放得下 32B（約 20 GB），長文件較不易爆。⑤16 GB 獨立顯卡：8B～14B 最快，RTX 5060 Ti 16GB 公開跑分 8B 約 59.0、14B 約 32.9 token/秒，約為 M4 Mac 16GB 的 3 倍。"
+   },
+   {
+    "t": 48,
+    "p": "紅線：模型超過 16 GB 顯存，就會掉回主記憶體，速度暴跌。token/秒可以想成「每秒吐出幾個字詞」。"
+   },
+   {
+    "t": 53,
+    "p": "照表選還是卡，常見兩個原因。第一，模型預設開思考（例如 Qwen3、DeepSeek-R1 在 Ollama 指令列），會先想一大段，看起來像當機；簡單問題在 Ollama 輸入 /set nothink 關掉思考，就能省掉思考時間。第二，瀏覽器分頁和通訊軟體吃光記憶體；關分頁或改用小一號的模型就順。"
+   },
+   {
+    "t": 69,
+    "p": "早報看法：小電腦別硬撐大模型，空等的時間成本比月費更貴。機密草稿、簡單分類留在本機跑，複雜分析、長文整理交給雲端大模型。"
+   },
+   {
+    "p": "說明：跑分整理自 LocalScore 公開數據（4-bit、Q4_K - Medium）；M4 Pro 那筆來自 48GB 機型。手機速度與每 1B 佔用空間為一般估算，實際表現依機型、量化版本與系統負載而異。"
+   }
+  ]
+ },
+ {
   "date": "2026-12-23",
   "title": "禾大AI早報｜週三AI賺錢案例｜包工程老闆用 ChatGPT，估計客人詢問多兩成五",
   "video": "https://www.youtube.com/shorts/LS0QUU_LReQ",
