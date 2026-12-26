@@ -1,5 +1,62 @@
 [
  {
+  "date": "2026-12-26",
+  "title": "AI 配音翻譯：中文影片用你自己的聲音講日文？ElevenLabs 新版｜禾大AI早報 週六AI影音創作",
+  "video": "https://www.youtube.com/@hoda_ai_brief/shorts",
+  "links": [
+   [
+    "ElevenLabs 官方部落格「Eleven Dubbing v2.5」（2026/12/15 發表）",
+    "https://elevenlabs.io/blog/eleven-dubbing-v2-5"
+   ],
+   [
+    "官方說明「Dubbing」使用步驟",
+    "https://elevenlabs.io/docs/eleven-creative/products/dubbing"
+   ],
+   [
+    "官方說明「支援語言」完整清單",
+    "https://elevenlabs.io/docs/overview/capabilities/dubbing"
+   ],
+   [
+    "官方價格頁（美元、未稅）",
+    "https://elevenlabs.io/pricing"
+   ],
+   [
+    "ElevenLabs 配音產品頁",
+    "https://elevenlabs.io/dubbing-studio"
+   ]
+  ],
+  "article": [
+   {
+    "t": 0,
+    "p": "一支中文影片，能不能用你自己的聲音講英文、講日文？AI 配音公司 ElevenLabs 在 2026/12/15 推出影片配音 Dubbing v2.5。"
+   },
+   {
+    "t": 10,
+    "p": "官方說它會保留原本說話者的聲音和情緒，支援 90 多種語言（含日文、中文），而且官方說是目前所知第一個能唱歌的配音模型。"
+   },
+   {
+    "t": 24,
+    "p": "用法：網頁版點「Dubbing」→ 上傳影片或貼影片網址 → 選要翻的語言 → 按生成。送出前會先顯示要花多少點數，讓你確認。"
+   },
+   {
+    "t": 36,
+    "p": "要花多少：免費方案每月 1 萬點，但新版配音每分鐘、每種語言要 13,500 點，免費點數不到 1 分鐘，而且免費方案做出來的配音有浮水印、不能去掉。商用授權在入門 Starter 方案：每月 6 美元（目前首月 1 美元優惠到 1/12）、3 萬點，大約 2 分鐘（單一語言，依官方點數推算）。"
+   },
+   {
+    "t": 57,
+    "p": "我們的看法：有外國客人或觀光客的店家，可以先翻自己的商品介紹影片。"
+   },
+   {
+    "t": 64,
+    "p": "注意：影片和裡面的音樂，你都要有權利，別人的歌不要拿來翻；發布前找懂那個語言的人聽一遍。"
+   },
+   {
+    "t": 72,
+    "p": "今天的小動作：拿一段 30 秒的商品影片，送出前看清楚點數；夠的話翻成英文，聽聽像不像你。價格以官方價格頁為準。"
+   }
+  ]
+ },
+ {
   "date": "2026-12-25",
   "title": "讓AI自己顧網站月入1800美元？先問這三件事｜禾大AI早報 週五 AI 賺錢",
   "video": "https://youtube.com/shorts/9-qoqQAR7dY",
