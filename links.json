@@ -1,5 +1,74 @@
 [
  {
+  "date": "2026-12-27",
+  "title": "禾大AI週報｜GitHub 本週熱門 Top 10（2026/12/27）",
+  "video": "https://www.youtube.com/@hoda_ai_brief/shorts",
+  "links": [
+   [
+    "第1名 GNM（Google 的開源 3D 人體模型）",
+    "https://github.com/google/GNM"
+   ],
+   [
+    "第2名 cinetic（用程式碼做發表會動畫的 AI 技能）",
+    "https://github.com/Leonxlnx/cinetic/releases"
+   ],
+   [
+    "第3名 reverse-api-engineer（把網站流量變成程式介面（使用前請先看目標網站條款））",
+    "https://github.com/kalil0321/reverse-api-engineer/releases"
+   ],
+   [
+    "第4名 3FS（DeepSeek 的 AI 訓練檔案系統）",
+    "https://github.com/deepseek-ai/3FS"
+   ],
+   [
+    "第5名 anarlog（資料留在本機的會議記錄軟體）",
+    "https://github.com/fastrepl/anarlog/releases"
+   ],
+   [
+    "第6名 garak（NVIDIA 的 AI 漏洞掃描器）",
+    "https://github.com/NVIDIA/garak/releases"
+   ],
+   [
+    "第7名 Vibe-Trading（交易研究代理（僅供研究，不構成投資建議））",
+    "https://github.com/HKUDS/Vibe-Trading/releases"
+   ],
+   [
+    "第8名 agentic-awesome-skills（近 4,000 個 AI 代理技能大全（來源混雜，安裝前請先檢查））",
+    "https://github.com/sickn33/agentic-awesome-skills/releases"
+   ],
+   [
+    "第9名 Horizon（自架的 AI 新聞雷達）",
+    "https://github.com/Thysrael/Horizon/releases"
+   ],
+   [
+    "第10名 immich（自架的相片影片備份）",
+    "https://github.com/immich-app/immich/releases"
+   ]
+  ],
+  "article": [
+   {
+    "t": 0,
+    "p": "這週 GitHub 熱門前 10 名全部換新，上一集（12/20）的 10 個一個都沒留下。一週新增星數最多的是第 2 名 Cinetic，8,807 顆。"
+   },
+   {
+    "t": 12,
+    "p": "提醒：這張榜是 GitHub 官方排序，不完全照一週新增星數（例如第 1 名 7,764 顆、第 2 名 8,807 顆）。"
+   },
+   {
+    "t": 17,
+    "p": "前 5 名：Google 的 GNM（3D 人體模型）、Cinetic（用程式碼做動畫）、reverse-api-engineer（把網站流量變成程式介面，使用前要看網站條款）、DeepSeek 的 3FS（AI 訓練檔案系統）、Anarlog（資料留在本機的會議記錄軟體）。"
+   },
+   {
+    "t": 44,
+    "p": "第 6 到第 10 名：NVIDIA garak（AI 漏洞掃描器）、Vibe-Trading（交易研究代理）、Agentic Awesome Skills（技能大全）、Horizon（AI 新聞雷達）、Immich（相片備份）。"
+   },
+   {
+    "t": 58,
+    "p": "我們的看法：10 個裡建議採納 1 個，是 garak，免費、Apache-2.0 授權，可以測客服 AI 會不會被話術騙；其他 9 個觀察或不用，這週我們什麼都沒安裝。"
+   }
+  ]
+ },
+ {
   "date": "2026-12-26",
   "title": "沒有顯卡也能跑大型AI？先看懂這3件事（Google Colab 雲端顯卡）｜禾大AI早報",
   "video": "https://youtube.com/shorts/WaKzMoNLG0g",
