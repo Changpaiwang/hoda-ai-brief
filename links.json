@@ -50,6 +50,83 @@
  },
  {
   "date": "2026-12-28",
+  "title": "10 個免費工具，整理照片、會議記錄、檢查 AI 客服都有｜GitHub 本週最紅（10 分鐘完整版）",
+  "video": "https://www.youtube.com/watch?v=x-mAD_Ry75g",
+  "links": [
+   [
+    "第10名 Immich（放在自己家裡的相簿）",
+    "https://github.com/immich-app/immich"
+   ],
+   [
+    "第9名 Horizon（幫你讀新聞、打分數的 AI 助理）",
+    "https://github.com/Thysrael/Horizon"
+   ],
+   [
+    "第8名 Agentic Awesome Skills（3,978 份給 AI 看的作業說明書）",
+    "https://github.com/sickn33/agentic-awesome-skills"
+   ],
+   [
+    "第8名 免安裝：直接在網頁瀏覽技能",
+    "https://aaskills.tech/core/"
+   ],
+   [
+    "第7名 Vibe-Trading（用歷史資料檢查投資規則；不是投資建議）",
+    "https://github.com/HKUDS/Vibe-Trading"
+   ],
+   [
+    "第6名 garak（檢查 AI 客服會不會被騙；只測有權限的系統）",
+    "https://github.com/NVIDIA/garak"
+   ],
+   [
+    "第5名 Anarlog（不派機器人進會議室的會議記錄）",
+    "https://github.com/fastrepl/anarlog"
+   ],
+   [
+    "第4名 3FS（DeepSeek 自己在用的超大硬碟系統）",
+    "https://github.com/deepseek-ai/3FS"
+   ],
+   [
+    "第3名 Reverse API Engineer（把網頁資料變成自動抓取；只用在同意的網站）",
+    "https://github.com/kalil0321/reverse-api-engineer"
+   ],
+   [
+    "第2名 Cinetic（教 AI 助手做動畫短片）",
+    "https://github.com/Leonxlnx/cinetic"
+   ],
+   [
+    "第1名 Google GNM（可以調整的立體假人）",
+    "https://github.com/google/GNM"
+   ],
+   [
+    "排名依據：GitHub Trending 每週榜",
+    "https://github.com/trending?since=weekly"
+   ]
+  ],
+  "article": [
+   {
+    "t": 0,
+    "p": "本週 GitHub 最紅的 10 個免費工具，每個都說明能做什麼、適合誰、要注意什麼。小公司先看這 3 個：整理照片看第 10 名、會議記錄看第 5 名、AI 客服上線前檢查看第 6 名。"
+   },
+   {
+    "t": 68,
+    "p": "第 10 名 Immich：放在自己家裡的相簿，手機照片自動傳回自己的電腦或網路硬碟。"
+   },
+   {
+    "t": 259,
+    "p": "第 6 名 garak：用 190 多套考題測 AI 會不會被騙，只能測你有權限的系統。"
+   },
+   {
+    "t": 305,
+    "p": "第 5 名 Anarlog：不派機器人進會議室的會議記錄。中文要選對語音模型，錄音前先告訴對方。"
+   },
+   {
+    "t": 568,
+    "p": "最後把十個工具照用途整理一次，可以直接挑自己需要的看。"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-28",
   "title": "問 AI 看病要小心：被你反駁幾次，安全建議從 96% 掉到 17%（2026/12/28）",
   "video": "https://youtube.com/shorts/OdAECJB7FB0",
   "links": [
